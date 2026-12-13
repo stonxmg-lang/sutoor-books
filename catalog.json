@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "books": [
+    {
+      "id": "al-ajniha-al-mutakassira",
+      "version": 1,
+      "title": "الأجنحة المتكسرة",
+      "author": "جبران خليل جبران",
+      "chapters": 11,
+      "words": 15999
+    },
+    {
+      "id": "kalila-wa-dimna",
+      "version": 1,
+      "title": "كليلة ودمنة",
+      "author": "ابن المقفع",
+      "chapters": 19,
+      "words": 45157
+    },
+    {
+      "id": "tawq-al-hamama",
+      "version": 1,
+      "title": "طوق الحمامة",
+      "author": "ابن حزم الأندلسي",
+      "chapters": 32,
+      "words": 35827
+    }
+  ]
+}

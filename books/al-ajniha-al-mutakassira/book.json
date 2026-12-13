@@ -1,0 +1,107 @@
+{
+  "format": 1,
+  "id": "al-ajniha-al-mutakassira",
+  "version": 1,
+  "title": "الأجنحة المتكسرة",
+  "author": {
+    "name": "جبران خليل جبران",
+    "died": 1931
+  },
+  "year": 1912,
+  "language": "ar",
+  "license": {
+    "text": "public-domain",
+    "edition": "CC BY-SA 4.0",
+    "attribution": "ويكي مصدر"
+  },
+  "source": {
+    "url": "https://ar.wikisource.org/wiki/%D8%A7%D9%84%D8%A3%D8%AC%D9%86%D8%AD%D8%A9_%D8%A7%D9%84%D9%85%D8%AA%D9%83%D8%B3%D8%B1%D8%A9",
+    "fetched": "2026-12-13"
+  },
+  "diacritized": false,
+  "stats": {
+    "chapters": 11,
+    "paragraphs": 262,
+    "sentences": 632,
+    "words": 15999
+  },
+  "chapters": [
+    {
+      "n": 1,
+      "title": "توطئة",
+      "file": "chapters/01.json",
+      "sentences": 17,
+      "words": 527
+    },
+    {
+      "n": 2,
+      "title": "الكآبة الخرساء",
+      "file": "chapters/02.json",
+      "sentences": 13,
+      "words": 610
+    },
+    {
+      "n": 3,
+      "title": "يد القضاء",
+      "file": "chapters/03.json",
+      "sentences": 31,
+      "words": 809
+    },
+    {
+      "n": 4,
+      "title": "في باب الهيكل",
+      "file": "chapters/04.json",
+      "sentences": 32,
+      "words": 902
+    },
+    {
+      "n": 5,
+      "title": "الشعلة البيضاء",
+      "file": "chapters/05.json",
+      "sentences": 25,
+      "words": 552
+    },
+    {
+      "n": 6,
+      "title": "العاصفة",
+      "file": "chapters/06.json",
+      "sentences": 106,
+      "words": 2388
+    },
+    {
+      "n": 7,
+      "title": "بحيرة النار",
+      "file": "chapters/07.json",
+      "sentences": 144,
+      "words": 3250
+    },
+    {
+      "n": 8,
+      "title": "أمام عرش الموت",
+      "file": "chapters/08.json",
+      "sentences": 106,
+      "words": 2867
+    },
+    {
+      "n": 9,
+      "title": "بين عشتروت والمسيح",
+      "file": "chapters/09.json",
+      "sentences": 29,
+      "words": 1049
+    },
+    {
+      "n": 10,
+      "title": "التضحية",
+      "file": "chapters/10.json",
+      "sentences": 64,
+      "words": 1852
+    },
+    {
+      "n": 11,
+      "title": "المنقذ",
+      "file": "chapters/11.json",
+      "sentences": 65,
+      "words": 1193
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "format": 1,
+  "id": "tawq-al-hamama",
+  "version": 1,
+  "title": "طوق الحمامة",
+  "author": {
+    "name": "ابن حزم الأندلسي",
+    "died": 1064
+  },
+  "year": 1022,
+  "language": "ar",
+  "license": {
+    "text": "public-domain",
+    "edition": "CC BY-SA 4.0",
+    "attribution": "ويكي مصدر"
+  },
+  "source": {
+    "url": "https://ar.wikisource.org/wiki/%D8%B7%D9%88%D9%82_%D8%A7%D9%84%D8%AD%D9%85%D8%A7%D9%85%D8%A9",
+    "fetched": "2026-12-13"
+  },
+  "diacritized": false,
+  "stats": {
+    "chapters": 32,
+    "paragraphs": 627,
+    "sentences": 1935,
+    "words": 35827
+  },
+  "chapters": [
+    {
+      "n": 1,
+      "title": "المقدمة",
+      "file": "chapters/01.json",
+      "sentences": 19,
+      "words": 561
+    },
+    {
+      "n": 2,
+      "title": "تقسيم الرسالة",
+      "file": "chapters/02.json",
+      "sentences": 12,
+      "words": 509
+    },
+    {
+      "n": 3,
+      "title": "الكلام في ماهية الحب",
+      "file": "chapters/03.json",
+      "sentences": 70,
+      "words": 1700
+    },
+    {
+      "n": 4,
+      "title": "علامات الحب",
+      "file": "chapters/04.json",
+      "sentences": 108,
+      "words": 1773
+    },
+    {
+      "n": 5,
+      "title": "من أحب في النوم",
+      "file": "chapters/05.json",
+      "sentences": 12,
+      "words": 225
+    },
+    {
+      "n": 6,
+      "title": "من أحب بالوصف",
+      "file": "chapters/06.json",
+      "sentences": 26,
+      "words": 429
+    },
+    {
+      "n": 7,
+      "title": "من أحب من نظرة واحدة",
+      "file": "chapters/07.json",
+      "sentences": 30,
+      "words": 483
+    },
+    {
+      "n": 8,
+      "title": "من لا يحب إلا مع المطاولة",
+      "file": "chapters/08.json",
+      "sentences": 36,
+      "words": 766
+    },
+    {
+      "n": 9,
+      "title": "من أحب صفة لم يستحسن بعدها غيرها مما يخالفها",
+      "file": "chapters/09.json",
+      "sentences": 27,
+      "words": 673
+    },
+    {
+      "n": 10,
+      "title": "التعريض بالقول",
+      "file": "chapters/10.json",
+      "sentences": 15,
+      "words": 359
+    },
+    {
+      "n": 11,
+      "title": "الإشارة بالعين",
+      "file": "chapters/11.json",
+      "sentences": 14,
+      "words": 436
+    },
+    {
+      "n": 12,
+      "title": "المراسلة",
+      "file": "chapters/12.json",
+      "sentences": 20,
+      "words": 276
+    },
+    {
+      "n": 13,
+      "title": "السفير",
+      "file": "chapters/13.json",
+      "sentences": 23,
+      "words": 298
+    },
+    {
+      "n": 14,
+      "title": "طي السر",
+      "file": "chapters/14.json",
+      "sentences": 54,
+      "words": 795
+    },
+    {
+      "n": 15,
+      "title": "الإذاعة",
+      "file": "chapters/15.json",
+      "sentences": 31,
+      "words": 705
+    },
+    {
+      "n": 16,
+      "title": "الطاعة",
+      "file": "chapters/16.json",
+      "sentences": 56,
+      "words": 1092
+    },
+    {
+      "n": 17,
+      "title": "المخالفة",
+      "file": "chapters/17.json",
+      "sentences": 6,
+      "words": 79
+    },
+    {
+      "n": 18,
+      "title": "العاذل",
+      "file": "chapters/18.json",
+      "sentences": 10,
+      "words": 216
+    },
+    {
+      "n": 19,
+      "title": "المساعد من الإخوان",
+      "file": "chapters/19.json",
+      "sentences": 22,
+      "words": 721
+    },
+    {
+      "n": 20,
+      "title": "الرقيب",
+      "file": "chapters/20.json",
+      "sentences": 42,
+      "words": 530
+    },
+    {
+      "n": 21,
+      "title": "الوشي",
+      "file": "chapters/21.json",
+      "sentences": 92,
+      "words": 1616
+    },
+    {
+      "n": 22,
+      "title": "الوصل",
+      "file": "chapters/22.json",
+      "sentences": 105,
+      "words": 1858
+    },
+    {
+      "n": 23,
+      "title": "الهجر",
+      "file": "chapters/23.json",
+      "sentences": 157,
+      "words": 2395
+    },
+    {
+      "n": 24,
+      "title": "الوفاء",
+      "file": "chapters/24.json",
+      "sentences": 65,
+      "words": 1334
+    },
+    {
+      "n": 25,
+      "title": "الغدر",
+      "file": "chapters/25.json",
+      "sentences": 18,
+      "words": 276
+    },
+    {
+      "n": 26,
+      "title": "البين",
+      "file": "chapters/26.json",
+      "sentences": 170,
+      "words": 2527
+    },
+    {
+      "n": 27,
+      "title": "القنوع",
+      "file": "chapters/27.json",
+      "sentences": 37,
+      "words": 485
+    },
+    {
+      "n": 28,
+      "title": "الضنى",
+      "file": "chapters/28.json",
+      "sentences": 40,
+      "words": 650
+    },
+    {
+      "n": 29,
+      "title": "السلو",
+      "file": "chapters/29.json",
+      "sentences": 127,
+      "words": 2620
+    },
+    {
+      "n": 30,
+      "title": "الموت",
+      "file": "chapters/30.json",
+      "sentences": 75,
+      "words": 1780
+    },
+    {
+      "n": 31,
+      "title": "قبح المعصية",
+      "file": "chapters/31.json",
+      "sentences": 275,
+      "words": 5427
+    },
+    {
+      "n": 32,
+      "title": "فضل التعفف",
+      "file": "chapters/32.json",
+      "sentences": 141,
+      "words": 2233
+    }
+  ]
+}

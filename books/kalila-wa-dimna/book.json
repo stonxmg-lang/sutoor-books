@@ -1,0 +1,163 @@
+{
+  "format": 1,
+  "id": "kalila-wa-dimna",
+  "version": 1,
+  "title": "كليلة ودمنة",
+  "author": {
+    "name": "ابن المقفع",
+    "died": 759
+  },
+  "year": 750,
+  "language": "ar",
+  "license": {
+    "text": "public-domain",
+    "edition": "CC BY-SA 4.0",
+    "attribution": "ويكي مصدر"
+  },
+  "source": {
+    "url": "https://ar.wikisource.org/wiki/%D9%83%D9%84%D9%8A%D9%84%D8%A9_%D9%88%D8%AF%D9%85%D9%86%D8%A9",
+    "fetched": "2026-12-13"
+  },
+  "diacritized": false,
+  "stats": {
+    "chapters": 19,
+    "paragraphs": 90,
+    "sentences": 2299,
+    "words": 45157
+  },
+  "chapters": [
+    {
+      "n": 1,
+      "title": "باب مقدمة الكتاب",
+      "file": "chapters/01.json",
+      "sentences": 286,
+      "words": 5312
+    },
+    {
+      "n": 2,
+      "title": "باب بعثة برزويه إلى بلاد الهند",
+      "file": "chapters/02.json",
+      "sentences": 94,
+      "words": 2153
+    },
+    {
+      "n": 3,
+      "title": "باب عرض الكتاب ترجمة عبد الله بن المقفع",
+      "file": "chapters/03.json",
+      "sentences": 92,
+      "words": 2236
+    },
+    {
+      "n": 4,
+      "title": "باب بروزيه ترجمة بزرجمهر بن البختكان",
+      "file": "chapters/04.json",
+      "sentences": 108,
+      "words": 2620
+    },
+    {
+      "n": 5,
+      "title": "باب الأسد والثور وهو أول الكتاب",
+      "file": "chapters/05.json",
+      "sentences": 483,
+      "words": 8795
+    },
+    {
+      "n": 6,
+      "title": "باب الفحص عن أمر دمنة",
+      "file": "chapters/06.json",
+      "sentences": 157,
+      "words": 3425
+    },
+    {
+      "n": 7,
+      "title": "باب الحمامة المطوقة",
+      "file": "chapters/07.json",
+      "sentences": 136,
+      "words": 3155
+    },
+    {
+      "n": 8,
+      "title": "باب البوم والغربان",
+      "file": "chapters/08.json",
+      "sentences": 175,
+      "words": 4314
+    },
+    {
+      "n": 9,
+      "title": "باب القرد والغيلم",
+      "file": "chapters/09.json",
+      "sentences": 37,
+      "words": 1164
+    },
+    {
+      "n": 10,
+      "title": "الناسك وابن عرس",
+      "file": "chapters/10.json",
+      "sentences": 19,
+      "words": 558
+    },
+    {
+      "n": 11,
+      "title": "باب الجرذ والسنور",
+      "file": "chapters/11.json",
+      "sentences": 47,
+      "words": 1185
+    },
+    {
+      "n": 12,
+      "title": "باب ابن الملك والطائر فنزة",
+      "file": "chapters/12.json",
+      "sentences": 65,
+      "words": 1277
+    },
+    {
+      "n": 13,
+      "title": "باب الأسد والشغبر الناسك وهو ابن آوى",
+      "file": "chapters/13.json",
+      "sentences": 87,
+      "words": 1717
+    },
+    {
+      "n": 14,
+      "title": "باب إيلاذ وبلاذ وايراخت",
+      "file": "chapters/14.json",
+      "sentences": 294,
+      "words": 3574
+    },
+    {
+      "n": 15,
+      "title": "باب اللبوة والإسوار والشغبر",
+      "file": "chapters/15.json",
+      "sentences": 37,
+      "words": 599
+    },
+    {
+      "n": 16,
+      "title": "باب الناسك والضيف",
+      "file": "chapters/16.json",
+      "sentences": 19,
+      "words": 287
+    },
+    {
+      "n": 17,
+      "title": "باب السائح والصائغ",
+      "file": "chapters/17.json",
+      "sentences": 61,
+      "words": 998
+    },
+    {
+      "n": 18,
+      "title": "باب ابن الملك وأصحابه",
+      "file": "chapters/18.json",
+      "sentences": 64,
+      "words": 1241
+    },
+    {
+      "n": 19,
+      "title": "باب الحمامة والثعلب ومالك الحزين",
+      "file": "chapters/19.json",
+      "sentences": 38,
+      "words": 547
+    }
+  ]
+}
