@@ -7,7 +7,8 @@
       "title": "الأجنحة المتكسرة",
       "author": "جبران خليل جبران",
       "chapters": 11,
-      "words": 15999
+      "words": 15999,
+      "cover": "books/al-ajniha-al-mutakassira/cover.jpg"
     },
     {
       "id": "kalila-wa-dimna",
@@ -15,7 +16,8 @@
       "title": "كليلة ودمنة",
       "author": "ابن المقفع",
       "chapters": 19,
-      "words": 45157
+      "words": 45157,
+      "cover": "books/kalila-wa-dimna/cover.jpg"
     },
     {
       "id": "tawq-al-hamama",
@@ -23,7 +25,8 @@
       "title": "طوق الحمامة",
       "author": "ابن حزم الأندلسي",
       "chapters": 32,
-      "words": 35827
+      "words": 35827,
+      "cover": "books/tawq-al-hamama/cover.jpg"
     }
   ]
 }

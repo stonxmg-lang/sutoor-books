@@ -250,5 +250,11 @@
       "sentences": 141,
       "words": 2233
     }
-  ]
+  ],
+  "cover": {
+    "file": "cover.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Or._927.pdf",
+    "license": "CC BY 4.0",
+    "credit": "أول صفحة من مخطوطة ليدن Or. 927، مكتبة جامعة ليدن، ويكيميديا كومنز"
+  }
 }

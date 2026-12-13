@@ -103,5 +103,11 @@
       "sentences": 65,
       "words": 1193
     }
-  ]
+  ],
+  "cover": {
+    "file": "cover.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:الأجنحة_المتكسرة_(1912)_-_جبران_خليل_جبران.pdf",
+    "license": "public-domain",
+    "credit": "غلاف الطبعة الأولى، نيويورك 1912، ويكيميديا كومنز"
+  }
 }

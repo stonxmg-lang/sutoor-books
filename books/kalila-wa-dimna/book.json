@@ -159,5 +159,11 @@
       "sentences": 38,
       "words": 547
     }
-  ]
+  ],
+  "cover": {
+    "file": "cover.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kalila-wa-Dimna_1.jpg",
+    "license": "public-domain",
+    "credit": "مخطوطة من القرن الثالث عشر، ويكيميديا كومنز"
+  }
 }
