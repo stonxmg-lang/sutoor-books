@@ -109,5 +109,9 @@
     "source": "https://commons.wikimedia.org/wiki/File:الأجنحة_المتكسرة_(1912)_-_جبران_خليل_جبران.pdf",
     "license": "public-domain",
     "credit": "غلاف الطبعة الأولى، نيويورك 1912، ويكيميديا كومنز"
+  },
+  "layout": {
+    "file": "layout.json",
+    "edition": "الطبعة الأولى، نيويورك 1912"
   }
 }
